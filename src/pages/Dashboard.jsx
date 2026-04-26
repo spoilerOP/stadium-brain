@@ -6,6 +6,7 @@ import ChallengeCard from "../components/ChallengeCard";
 import PerformanceChart from "../components/PerformanceChart";
 import AlertBanner from "../components/AlertBanner";
 import LostAndFound from "../components/LostAndFound";
+import ScoreTicker from "../components/ScoreTicker";
 import { motion } from "framer-motion";
 
 export default function Dashboard() {
@@ -16,6 +17,7 @@ export default function Dashboard() {
 
             <div className="flex-1 flex flex-col h-screen overflow-hidden">
                 <AlertBanner />
+                <ScoreTicker />
                 
                 <main className="flex-1 p-8 space-y-8 overflow-auto scrollbar-hide">
                 
